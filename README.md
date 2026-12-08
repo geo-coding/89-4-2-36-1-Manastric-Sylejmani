@@ -121,6 +121,13 @@ $ dyfishet
 
 3845,3846
 
+00033-0,00747-0,00795-0,01735-1
+
+00033-0 
+00747-0
+00795-0
+01735-1  
+
 
 3845,3849,6365
 
@@ -275,5 +282,7 @@ Diferenca mes asaj qe merr dhe qe jep eshte 32.54 m² (jep).
 Tabela me e detajuar eshte vendosur tek koordinatat e pikave tek file i bashkimit te parcelave ne nje exel sheet te veqante me titull "Kembimi...".
 
 ```
+
+
 
 
