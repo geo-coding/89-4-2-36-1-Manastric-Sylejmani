@@ -76,6 +76,8 @@ Gjithsej:       483
 | 00045-2  | 483   | -------  | ---   |
 | Gjithsej | 12569 | Gjithsej | 12569 |
 
+12568.994
+
 
 
 # pronari
