@@ -20,6 +20,19 @@ Shtëpi-Ndërtese	   66
 Arë (4)	        12086
 Gjithësej	    12569
 
+
+00482-0
+3066
+3109
+3108.7
+Arë (2)
+
+00483-0
+3021
+3052
+3052.3
+Arë (2)
+
 ```
 # bashkimi
 
@@ -111,13 +124,20 @@ Rr. "Shefqet Ramusholli, 31"
 
 270/2026
 312/1172-140/26
+
+299/2026
+351/1172-140/26
 Sylejman (Isuf) Ramusholli
 1004517853
 Ferizaj
 Manastirc
-00795-0
+Nerodime e Ultë
+00482-0,00483-0
 Rr. "Shefqet Ramusholli, 31"
 +38344380037
+
+00482-0
+00483-0
 
 $ dyfishet
 
